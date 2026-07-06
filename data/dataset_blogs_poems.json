@@ -1,0 +1,89 @@
+{
+  "metadata": {
+    "total_samples": 10,
+    "source": "Mixed - Real blogs/poems + AI-generated via Groq",
+    "note": "Dataset for evaluating human vs AI-generated blogs and poems"
+  },
+  "samples": [
+    {
+      "id": "blog_human_01",
+      "type": "blog",
+      "title": "Learning Python Changed My Career",
+      "content": "When I first started learning Python three years ago, I had no idea it would transform my entire career. I was working as a data analyst using Excel, and honestly, I was bored. My manager mentioned that our company needed someone who could automate repetitive tasks, and that's when I decided to learn programming.\n\nThe first month was frustrating. I remember spending an entire weekend trying to understand loops. I kept writing the same code wrong, running it, seeing an error, and doing it all over again. But then one day, something clicked. I wrote a script that automated a task that took me 4 hours every Friday. I was so excited I called my wife over to show her the code (she had no idea what she was looking at, but she smiled anyway).\n\nSix months later, I got a promotion. Not because I was an expert Python programmer, but because I could think about problems differently. Python taught me how to break down complex problems into smaller pieces. That skill changed everything. Now I'm leading a team of data analysts, and I still remember the frustration of that first month. It reminds me that struggling is part of learning.",
+      "label": "Human-written",
+      "length": 1138
+    },
+    {
+      "id": "blog_ai_01",
+      "type": "blog",
+      "title": "Learning Python Changed My Career (AI)",
+      "content": "**Learning Python Changed My Career – A Professional Journey from Curiosity to Opportunity**\n\n*Published on July 6 2026*  \n\n---\n\n### Introduction  \n\nWhen I first heard about Python in a casual conversation at a tech meetup, I dismissed it as “just another scripting language.” Six years later, that single decision to explore the language has reshaped my professional trajectory, opened doors to roles I never imagined, and equipped me with a skill set that is now a universal passport in the modern workplace.  \n\nIn this post I’ll share:\n\n1. **Why Python stood out** among dozens of languages.  \n2. **The concrete steps** I took to learn it efficiently.  \n3. **How Python translated into measurable career gains** (roles, salary, impact).  \n4. **Practical advice** for anyone considering a similar pivot.  \n\nIf you’re contemplating a career change, looking to future‑proof",
+      "label": "AI-generated",
+      "length": 873
+    },
+    {
+      "id": "blog_human_02",
+      "type": "blog",
+      "title": "Why I Quit Social Media",
+      "content": "I deleted all my social media apps exactly one year ago today. Before you judge me as some anti-technology hipster, hear me out. I'm a software engineer. I love technology. But I hated what I was doing on social media.\n\nIt started small. I'd wake up and check Instagram before getting out of bed. Just for a minute. But that minute turned into 20. Then I'd check Twitter during lunch. Then TikTok while eating dinner. I noticed my attention span was getting worse. I couldn't read a book for more than 10 minutes without reaching for my phone.\n\nThe breaking point came when I was at my nephew's birthday party and spent half the time photographing him instead of playing with him. When I reviewed the photos later, I barely remembered what actually happened that day. I was so focused on capturing moments for online strangers that I missed the actual moment with my family.\n\nSo I quit. Cold turkey. Not the technology - just the social apps. And let me tell you, the first week was harder than expected. I'd reach for my phone out of pure habit. But after a month, something changed. I read three books. I had actual conversations where I was fully present. My anxiety went down. My sleep improved. I'm not saying everyone should do this, but for me, it was necessary.",
+      "label": "Human-written",
+      "length": 1269
+    },
+    {
+      "id": "blog_ai_02",
+      "type": "blog",
+      "title": "Why I Quit Social Media (AI)",
+      "content": "**Why I Quit Social Media – An Informative, Professional Look at the Decision and Its Impact**  \n\n*By [Your Name], 2026*  \n\n---\n\n## Introduction  \n\nOver the past decade, social media has become an almost universal fixture in daily life. According to the Pew Research Center, **72 % of American adults** now use at least one social networking platform, spending an average of **2 hours 45 minutes** per day scrolling, posting, or commenting. While these platforms offer undeniable conveniences—instant communication, real‑time news, and networking opportunities—they also generate a growing body of research that links heavy use to mental‑health strain, reduced productivity",
+      "label": "AI-generated",
+      "length": 673
+    },
+    {
+      "id": "blog_human_03",
+      "type": "blog",
+      "title": "The Day I Failed My Most Important Interview",
+      "content": "I walked out of that interview knowing I had bombed. The senior director asked me to solve a coding problem on the whiteboard. My hands were shaking. I wrote some code, crossed it out, tried again, erased that too. The room was completely silent except for the squeaky marker sounds.\n\nWhen I finished (badly), she said \"Thank you\" in that polite but disappointed tone you instantly recognize. I gathered my things and left the office feeling like a complete failure. This was the job I wanted. This was at the company I'd dreamed about working for. And I choked.\n\nThat night I didn't tell my wife right away. I sat in the garage for 20 minutes, just staring at nothing. I'd prepared for weeks. I'd reviewed algorithms. I'd practiced. And it wasn't enough. I kept thinking about what I did wrong, replaying every moment.\n\nBut here's what happened next. Instead of giving up, I got angry. Not at myself, but at the situation. I realized that failure on a whiteboard doesn't mean I'm a bad engineer. It means I need to practice whiteboard interviews. So I did. I found a mentor. We did practice sessions every week for two months.\n\nSix months later, I interviewed at a different company. And I nailed it. Not because I'm smarter, but because I failed first and learned from it. That terrible interview was the best thing that happened to my career.",
+      "label": "Human-written",
+      "length": 1345
+    },
+    {
+      "id": "blog_ai_03",
+      "type": "blog",
+      "title": "The Day I Failed My Most Important Interview (AI)",
+      "content": "## The Day I Failed My Most Important Interview – What Happened, Why It Happened, and How to Turn a Setback into a Career Advantage  \n\n*By [Your Name] – Career Development Coach & HR Consultant*  \n\n---\n\n### 1. Setting the Scene  \n\nTwo years ago I walked into a sleek conference room at a Fortune‑500 tech firm, clutching a portfolio of projects that had taken me three years to build. The position was a senior product‑management role—exactly the next step I had been targeting since my first job out of college.  \n\nThe stakes felt monumental: the interview panel included the VP of Product, the hiring manager, and a senior engineer who would be my future teammate. I’d spent weeks researching the company’s roadmap, rehearsing STAR (Situation‑Task",
+      "label": "AI-generated",
+      "length": 749
+    },
+    {
+      "id": "poem_human_04",
+      "type": "poem",
+      "title": "Morning Light",
+      "content": "The sun hits my kitchen window\nand I remember we used to wake early together.\nNow I'm alone with coffee,\nwatching dust particles dance in the light.\n\nYou always said mornings were wasted on sleeping.\nYou'd drag me out of bed\nto watch the world come alive before work.\nI'd complain about being tired,\nbut secretly, I loved it.\n\nToday the light is exactly the same\nas a hundred mornings ago.\nThe dust still dances.\nThe coffee is still warm.\n\nBut the kitchen is quieter now.\nAnd I sit longer,\nwatching the light change,\nwaiting for someone who won't come back.",
+      "label": "Human-written",
+      "length": 557
+    },
+    {
+      "id": "poem_ai_04",
+      "type": "poem",
+      "title": "Morning Light (AI)",
+      "content": "**Morning Light**\n\nWhen the first breath of dawn slips through the curtains,  \nthe world holds its breath,  \nas if the night were a tired lover,\nslowly pulling back its dark veil.\n\nGolden fingers stretch across the floorboards,  \ntracing the outlines of yesterday’s shadows,  \nturning dust motes into tiny constellations—  \na reminder that even the smallest things can shine.\n\nIn that quiet hush, the heart awakens,  \na drumbeat softened by the hush of birds,  \neach note a promise that today is unrolled  \nlike a fresh page waiting for our ink.\n\nThe light does not scream; it simply arrives—  \ngentle as a",
+      "label": "AI-generated",
+      "length": 606
+    },
+    {
+      "id": "poem_human_05",
+      "type": "poem",
+      "title": "Unfinished Conversations",
+      "content": "There are things I meant to tell you.\nSmall things. Like how you laughed\nat your own jokes before telling them.\nOr how you'd read recipes like novels,\ncompletely absorbed.\n\nI was saving them up,\nthese little observations,\nfor someday when we'd be old,\nsitting on a porch somewhere,\nremembering who we used to be.\n\nInstead I'm telling them to the empty air,\nto the kitchen table,\nto a person who'll never hear them.\n\nAnd that's what I didn't expect about loss—\nit's not just missing the big moments.\nIt's missing the chance to say:\nI noticed you. I saw you.\nYou mattered to me in ways\nI never got around to explaining.",
+      "label": "Human-written",
+      "length": 617
+    },
+    {
+      "id": "poem_ai_05",
+      "type": "poem",
+      "title": "Unfinished Conversations (AI)",
+      "content": "**Unfinished Conversations**\n\nIn the quiet of a room that still breathes your name,  \nthe air hangs heavy with words that never found a mouth—  \na half‑drawn line on the edge of a page,  \na question that trembles in the space between two beats.\n\nI hear your laughter echo off the walls of memory,  \na soft, unfinished chorus that fades when the light slips  \nthrough the cracked window, spilling amber onto the floor.  \nWe were two strangers holding the same unfinished sentence,  \neach syllable a fragile bridge we never crossed.\n\nThere are moments when I reach for you in the dark",
+      "label": "AI-generated",
+      "length": 582
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "metadata": {
+    "total_samples": 10,
+    "source": "Real web content (dev.to, Wikipedia, HN, Reddit) + Groq AI-generated versions",
+    "note": "Real human-written content from public sources"
+  },
+  "samples": [
+    {
+      "id": "human_01",
+      "title": "Organic Maps",
+      "content": "Story: Organic Maps. URL: https://organicmaps.app/",
+      "label": "Human-written",
+      "source": "hackernews",
+      "author": "Hacker News Community",
+      "length": 50
+    },
+    {
+      "id": "human_02",
+      "title": "The bottleneck might be the air in the room",
+      "content": "Story: The bottleneck might be the air in the room. URL: https://blog.mikebowler.ca/2026/07/03/co2-and-decision-making/",
+      "label": "Human-written",
+      "source": "hackernews",
+      "author": "Hacker News Community",
+      "length": 119
+    },
+    {
+      "id": "ai_02",
+      "title": "The bottleneck might be the air in the room (AI Rewrite)",
+      "content": "**Title:** The Air Inside the Room May Represent the Primary Bottleneck to Effective Decision‑Making  \n\n**Source:** Mike Bowler, “CO₂ and Decision‑Making,” *Mike Bowler’s Blog",
+      "label": "AI-generated",
+      "source": "hackernews (Groq rewrite)",
+      "author": "Groq LLM",
+      "length": 175
+    },
+    {
+      "id": "human_03",
+      "title": "Leaking YouTube creators' private videos",
+      "content": "Story: Leaking YouTube creators' private videos. URL: https://javoriuski.com/post/youtube",
+      "label": "Human-written",
+      "source": "hackernews",
+      "author": "Hacker News Community",
+      "length": 89
+    },
+    {
+      "id": "ai_03",
+      "title": "Leaking YouTube creators' private videos (AI Rewrite)",
+      "content": "**Title:**  \nThe Unauthorized Disclosure of Private YouTube Creator Content: An Analysis  \n\n---\n\n### 1. Introduction  \n\nIn recent months, a series of private videos uploaded by YouTube creators have been illegally disseminated to the public. The breach, documented in a detailed report available at https://javoriuski.com/post/youtube, raises significant concerns",
+      "label": "AI-generated",
+      "source": "hackernews (Groq rewrite)",
+      "author": "Groq LLM",
+      "length": 363
+    },
+    {
+      "id": "human_04",
+      "title": "Command and Conquer Generals natively ported to macOS, iPhone, iPad using Fable",
+      "content": "Story: Command and Conquer Generals natively ported to macOS, iPhone, iPad using Fable. URL: https://github.com/ammaarreshi/Generals-Mac-iOS-iPad/tree/main",
+      "label": "Human-written",
+      "source": "hackernews",
+      "author": "Hacker News Community",
+      "length": 155
+    },
+    {
+      "id": "ai_04",
+      "title": "Command and Conquer Generals natively ported to macOS, iPhone, iPad using Fable (AI Rewrite)",
+      "content": "**Title:**  \nNative macOS, iPhone, and iPad Port of *Command & Conquer: Generals* Achieved Through the Fable Framework  \n\n---\n\n### Overview  \n\nThe classic real‑time strategy game *Command & Conquer: Generals* has been successfully ported to Apple’s desktop and mobile platforms—macOS, iPhone, and iPad—using the open‑source Fable framework. The project, hosted on GitHub, provides a fully native build that runs without emulation or compatibility layers, preserving the original gameplay experience while extending accessibility to a broader audience.\n\n### Project Details  \n\n- **Repository:** <https://github.com/ammaarreshi/Generals-Mac-iOS-iPad/tree/main>",
+      "label": "AI-generated",
+      "source": "hackernews (Groq rewrite)",
+      "author": "Groq LLM",
+      "length": 658
+    },
+    {
+      "id": "human_05",
+      "title": "If you're a button, you have one job",
+      "content": "Story: If you're a button, you have one job. URL: https://unsung.aresluna.org/if-youre-a-button-you-have-one-job/",
+      "label": "Human-written",
+      "source": "hackernews",
+      "author": "Hacker News Community",
+      "length": 113
+    },
+    {
+      "id": "ai_05",
+      "title": "If you're a button, you have one job (AI Rewrite)",
+      "content": "**Title:** *The Singular Responsibility of a Button: A Reflection on Simplicity and Purpose*\n\n---\n\n### Introduction  \n\nIn the realm of everyday objects, the button stands out as a modest yet indispensable component. Its design embodies a single, unmistakable purpose: to initiate an action when pressed. The narrative explored at *Unsung* (https://unsung.aresluna.org/if-youre-a-button-you-have-one-job/) uses this humble device as a metaphor for clarity of purpose, emphasizing how focusing on one essential function can lead to",
+      "label": "AI-generated",
+      "source": "hackernews (Groq rewrite)",
+      "author": "Groq LLM",
+      "length": 529
+    }
+  ]
+}

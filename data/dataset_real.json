@@ -1,0 +1,89 @@
+{
+  "metadata": {
+    "total_samples": 10,
+    "source": "Mixed - Human answers from examples, AI generated via Groq",
+    "note": "Real dataset with actual question-answer pairs"
+  },
+  "samples": [
+    {
+      "id": "human_01",
+      "question": "What are the best practices for writing clean code?",
+      "answer": "In my experience, clean code is about making your intentions clear. I usually start by naming variables descriptively - instead of 'x' or 'tmp', I use names that explain what the variable actually does. I also try to keep functions small and focused on doing one thing well. When I'm reviewing code, if I have to scroll to understand what a function does, that's usually a sign it's too long. I also comment WHY I did something, not WHAT I did - the code shows the what, but comments should explain the reasoning.",
+      "label": "Human-written",
+      "category": "programming",
+      "length": 513
+    },
+    {
+      "id": "ai_01",
+      "question": "What are the best practices for writing clean code?",
+      "answer": "**Best Practices for Writing Clean Code**\n\n1. **Use Meaningful Names**\n   - Choose descriptive, pronounceable identifiers for variables, functions, classes, and modules.\n   - Follow consistent naming conventions (e.g., `camelCase` for variables, `PascalCase` for classes).\n\n2. **Keep Functions Small & Focused**\n   - Aim for one responsibility per function.\n   - Limit the number of parameters (ideally ≤ 3).\n   - Return early to avoid deep nesting.\n\n3. **Write Self‑Documenting Code**\n   - Let the",
+      "label": "AI-generated",
+      "category": "programming",
+      "length": 498
+    },
+    {
+      "id": "human_02",
+      "question": "How do I overcome procrastination?",
+      "answer": "Procrastination is something I struggle with too. What worked for me was breaking tasks into smaller pieces. Instead of 'write the report', I'd say 'write the introduction' or 'gather sources'. It makes starting easier. Also, I noticed I procrastinate more when I'm tired or hungry, so I take care of those first. Another trick - I set a timer for just 15 minutes and commit to working that long. Once I start, it's usually not as bad as I thought.",
+      "label": "Human-written",
+      "category": "productivity",
+      "length": 448
+    },
+    {
+      "id": "ai_02",
+      "question": "How do I overcome procrastination?",
+      "answer": "**How to Overcome Procrastination – A Practical Guide**\n\n1. **Identify the Root Cause**  \n   - *Fear of failure / perfectionism* → worry about not doing it perfectly.  \n   - *Task aversion* → the work feels boring or overwhelming.  \n   - *Lack of clarity* → you’re not sure exactly what to do.",
+      "label": "AI-generated",
+      "category": "productivity",
+      "length": 293
+    },
+    {
+      "id": "human_03",
+      "question": "What is machine learning and how does it work?",
+      "answer": "Machine learning is basically teaching computers to learn from data instead of explicitly programming them. You give the computer examples - like pictures of cats and dogs labeled correctly - and it learns patterns. Then when you show it a new picture, it can guess if it's a cat or dog based on what it learned. The 'learning' part means the computer adjusts itself to get better at predictions. I find it helpful to think of it like how kids learn - they see examples, not detailed rules.",
+      "label": "Human-written",
+      "category": "ai",
+      "length": 490
+    },
+    {
+      "id": "ai_03",
+      "question": "What is machine learning and how does it work?",
+      "answer": "**Machine learning (ML)** is a branch of artificial intelligence that enables computers to improve their performance on a task by learning from data rather than being explicitly programmed with fixed rules.\n\n### How it works\n\n1. **Collect data** – Gather examples (inputs) and, when available, the desired outputs (labels).  \n2. **Choose a model** – Select a mathematical structure (e.g., linear regression, decision tree, neural network) that",
+      "label": "AI-generated",
+      "category": "ai",
+      "length": 443
+    },
+    {
+      "id": "human_04",
+      "question": "How can I improve my public speaking skills?",
+      "answer": "I used to be terrified of public speaking. The thing that helped most was practice and preparation. I'd practice in front of the mirror, then friends, then small groups. Knowing my material really well removed a lot of anxiety. During presentations, I learned to pause when I'm nervous instead of rushing. Looking at friendly faces in the audience helps too. And honestly, realizing that audiences want you to succeed, not fail, was a game changer for my confidence.",
+      "label": "Human-written",
+      "category": "communication",
+      "length": 466
+    },
+    {
+      "id": "ai_04",
+      "question": "How can I improve my public speaking skills?",
+      "answer": "Improving your public‑speaking skills is a blend of preparation, practice, and mindset. Here’s a concise, step‑by‑step guide you can start using right away:\n\n| Step | What to Do | Why It Helps |\n|------|------------|--------------|\n| **1. Clarify Your Goal** | Define the purpose of your talk (inform, persuade, inspire) and the key take‑away you want the audience to remember. | Keeps your content focused and",
+      "label": "AI-generated",
+      "category": "communication",
+      "length": 410
+    },
+    {
+      "id": "human_05",
+      "question": "What are the benefits of regular exercise?",
+      "answer": "Regular exercise has changed my life. I started small - just 20 minutes of walking daily. Over time, I have more energy, sleep better, and feel less stressed. I used to think I needed to hit the gym hard, but consistency matters more than intensity. Even on busy days, I try to do something rather than nothing. The mental benefits are just as important as physical - after a workout, my mood is always better.",
+      "label": "Human-written",
+      "category": "health",
+      "length": 410
+    },
+    {
+      "id": "ai_05",
+      "question": "What are the benefits of regular exercise?",
+      "answer": "Regular exercise offers numerous physical, mental, and social benefits, including:\n\n**Physical health**\n- **Improves cardiovascular fitness** – stronger heart and better circulation lower the risk of heart disease and stroke.  \n- **Supports healthy weight management** – burns calories and boosts metabolism.  \n- **Strengthens muscles and bones** – resistance training increases muscle mass; weight‑bearing activity improves bone density, reducing osteoporosis risk.  \n- **Enhances flexibility and balance** – reduces falls and injury, especially",
+      "label": "AI-generated",
+      "category": "health",
+      "length": 546
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "test_samples": [
+    {
+      "id": "human_001",
+      "label": "human",
+      "domain": "general",
+      "text": "I went to the coffee shop this morning and it was packed. Like, every table had someone working on a laptop. I grabbed my usual order and just stood by the window for a bit, watching people rush by. The whole thing felt kind of chaotic but also comforting, you know? There's something nice about being around other people even if you're all doing your own thing."
+    },
+    {
+      "id": "human_002",
+      "label": "human",
+      "domain": "technical",
+      "text": "We had to debug this weird issue yesterday. The API kept timing out at random intervals. Spent three hours just logging everything, and turns out it was a simple memory leak in the connection pool. Felt stupid once we found it, but at least it's fixed now. Code review tomorrow should be fun."
+    },
+    {
+      "id": "human_003",
+      "label": "human",
+      "domain": "creative",
+      "text": "Rain pounded against the old windows. She wondered if he was thinking of her too. Probably not. He was always terrible at remembering things—her birthday, anniversaries, the little moments that mattered. She poured another cup of coffee. It was cold now."
+    },
+    {
+      "id": "ai_001",
+      "label": "ai",
+      "domain": "general",
+      "text": "The importance of maintaining a healthy lifestyle cannot be overstated in today's modern world. Furthermore, it is crucial to understand that regular exercise, balanced nutrition, and adequate sleep are fundamental pillars of well-being. In conclusion, individuals who prioritize their health benefit from increased energy levels, improved mental clarity, and a greater sense of overall satisfaction in their daily lives."
+    },
+    {
+      "id": "ai_002",
+      "label": "ai",
+      "domain": "technical",
+      "text": "The implementation of scalable microservices architecture requires careful consideration of several key factors. Additionally, one must ensure that service communication protocols are well-defined and monitoring systems are in place to track performance metrics. Moreover, it is essential to implement robust error handling and graceful degradation strategies to maintain system stability and reliability."
+    },
+    {
+      "id": "ai_003",
+      "label": "ai",
+      "domain": "creative",
+      "text": "The morning sun illuminated the quiet street with golden light. The birds sang their melodious songs in the trees above. The world seemed peaceful and serene at this moment. Everything was in harmony. The gentle breeze carried the scent of flowers through the air. It was a beautiful day. All was right with the world."
+    },
+    {
+      "id": "human_004",
+      "label": "human",
+      "domain": "general",
+      "text": "My roommate keeps leaving dirty dishes in the sink. I don't understand why it's so hard to just wash them. Like, we have a perfectly good dishwasher. I've tried talking to him about it but he just shrugs. At this point I'm considering just leaving them there too and see how long it takes before he gets the hint. Petty? Maybe. But I'm tired of being the only one who cares."
+    },
+    {
+      "id": "human_005",
+      "label": "human",
+      "domain": "technical",
+      "text": "Just deployed the new feature to staging. Tests pass locally but there's something weird happening in the CI environment. The database is returning null values that shouldn't be null. I'm gonna dig into the logs tomorrow. Might be a timezone issue or something with the migration script."
+    },
+    {
+      "id": "ai_004",
+      "label": "ai",
+      "domain": "general",
+      "text": "The significance of effective communication in professional environments cannot be underestimated. When individuals engage in clear and respectful dialogue, they foster stronger relationships and enhance collaborative efforts. Therefore, it is imperative that organizations invest in communication training programs. Such initiatives ultimately lead to improved productivity and employee satisfaction across all departments."
+    },
+    {
+      "id": "ai_005",
+      "label": "ai",
+      "domain": "technical",
+      "text": "Database optimization is a multifaceted process that involves numerous considerations. One must evaluate indexing strategies, query performance, and storage allocation. Furthermore, regular maintenance tasks including vacuuming and analyzing tables are essential. Additionally, connection pooling mechanisms should be implemented to maximize efficiency. These measures collectively contribute to enhanced system performance and reliability."
+    },
+    {
+      "id": "uncertain_001",
+      "label": "uncertain",
+      "domain": "general",
+      "text": "The project took longer than expected. There were several challenges along the way that we had to work through. First, we had resource constraints. Then there were technical issues that weren't immediately obvious. Despite these obstacles, we managed to deliver a working solution. The team did a good job adapting to each problem as it came up."
+    },
+    {
+      "id": "uncertain_002",
+      "label": "uncertain",
+      "domain": "technical",
+      "text": "We implemented caching to improve performance. The system now responds faster to user requests. We used Redis for the in-memory cache. This significantly reduced database load. We also optimized several queries. The overall system performance improved by about thirty percent."
+    },
+    {
+      "id": "edge_case_short",
+      "label": "human",
+      "domain": "edge_case",
+      "text": "Quick note: meeting at 3pm."
+    },
+    {
+      "id": "edge_case_formal",
+      "label": "human",
+      "domain": "edge_case",
+      "text": "The implementation of the aforementioned strategy necessitates a comprehensive evaluation of existing infrastructure parameters. Such assessment should encompass both quantitative metrics and qualitative considerations. The resulting recommendations will inform subsequent decision-making processes."
+    },
+    {
+      "id": "edge_case_mixed",
+      "label": "human",
+      "domain": "edge_case",
+      "text": "So yeah, basically what happened was the server went down. It was totally unexpected. We had to restart everything. The docs weren't super clear about the config. Anyway, it's working now. All systems operational."
+    }
+  ],
+  "test_instructions": {
+    "how_to_use": "Run each sample through your detection pipeline and record: (1) Signal 1 score, (2) Signal 2 score, (3) Final combined score, (4) Predicted label",
+    "success_criteria": "Aim for >80% correct classification on human/ai samples. Uncertain samples can go either way—focus on margin of error.",
+    "domains": [
+      "general: Everyday casual writing",
+      "technical: Software/engineering topics",
+      "creative: Narrative/descriptive writing",
+      "edge_case: Short texts, very formal, mixed styles"
+    ]
+  }
+}
